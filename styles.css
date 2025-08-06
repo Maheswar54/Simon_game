@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+   
+}
+.game-button {
+    width: 100px;
+    height: 100px;
+    border-radius:10%;
+    border:10px solid #333;
+    margin:1.5rem;
+}
+.game-container{
+    display: flex;
+    justify-content: center;
+    
+
+}
+
+.game-button:hover {
+    transform: scale(1.1);
+}
+.game-button#green {
+    background-color: #4CAF50; 
+}
+.game-button#orange {
+    background-color: hwb(27 3% 7%); 
+}
+.game-button#pink {
+    background-color: hsl(323, 100%, 62%); 
+}
+.game-button#blue {
+    background-color: #2196F3; 
+}
+
+.gameflash {
+    background-color: white !important; /* Bright flash */
+}
+ .userflash{
+    background-color: black !important; /* User flash */
+ }
